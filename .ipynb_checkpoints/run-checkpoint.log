@@ -1,0 +1,23 @@
+2026-04-21T13:36:19 | INFO     | ============================================================
+2026-04-21T13:36:19 | INFO     | Job started
+2026-04-21T13:36:19 | INFO     |   input   : data.csv
+2026-04-21T13:36:19 | INFO     |   config  : config.yaml
+2026-04-21T13:36:19 | INFO     |   output  : metrics.json
+2026-04-21T13:36:19 | INFO     |   log-file: run.log
+2026-04-21T13:36:19 | INFO     | ============================================================
+2026-04-21T13:36:19 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-04-21T13:36:19 | INFO     | Random seed set to 42
+2026-04-21T13:36:19 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-04-21T13:36:19 | INFO     | Rolling mean computed — window=5, NaN warm-up rows=4
+2026-04-21T13:36:19 | INFO     | Signal generated — valid rows=9996, signal_1_count=4989, signal_0_count=5007
+2026-04-21T13:36:19 | INFO     | Metrics written to metrics.json
+2026-04-21T13:36:19 | INFO     | Metrics summary:
+2026-04-21T13:36:19 | INFO     |   version: v1
+2026-04-21T13:36:19 | INFO     |   rows_processed: 10000
+2026-04-21T13:36:19 | INFO     |   metric: signal_rate
+2026-04-21T13:36:19 | INFO     |   value: 0.4991
+2026-04-21T13:36:19 | INFO     |   latency_ms: 47
+2026-04-21T13:36:19 | INFO     |   seed: 42
+2026-04-21T13:36:19 | INFO     |   status: success
+2026-04-21T13:36:19 | INFO     | Job completed successfully
+2026-04-21T13:36:19 | INFO     | ============================================================
